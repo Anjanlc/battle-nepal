@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I built Battle Nepal in the browser, and what went wrong</title>
+<meta name="description" content="A .NET developer on building a 3D open world game with Claude, an AI assistant: road bugs, download size and keeping track of credits.">
+<link rel="canonical" href="https://lamichhaneanjan.com.np/battle-nepal/articles/how-i-built-battle-nepal/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Site">
+  <ul class="wrap">
+    <li><a href="../../">Home</a></li>
+    <li><a href="../../how-to-play/">How to play</a></li>
+    <li><a href="../../missions/">Missions</a></li>
+    <li><a href="../../tips/">Tips</a></li>
+    <li><a href="../../articles/">Articles</a></li>
+    <li><a href="https://lamichhaneanjan.com.np/">Portfolio</a></li>
+  </ul>
+</nav>
+
+<main class="wrap">
+  <header class="page-head">
+    <h1 class="page-title">How I built an open world Nepal in the browser, and what went wrong</h1>
+    <p class="note">By Anjan Lamichhane. Published <time datetime="2026-12-28">28 December 2026</time>.</p>
+  </header>
+
+  <section>
+    <p>I am a C# .NET developer in Kathmandu. My normal work is web apps, mobile apps and databases, not 3D games. Battle Nepal was something new for me.</p>
+  </section>
+
+  <section>
+    <h2>Who did what</h2>
+    <p>I built the game with Claude, an AI assistant. I want to be clear about that. I chose the ideas, the places, the missions and the name. Claude wrote the code. Then I played each version, found what was wrong and explained what to fix. We repeated this many times.</p>
+    <p>The first version and the main updates took about two days. It runs in the browser with three.js, a free 3D library, so nobody has to install anything.</p>
+  </section>
+
+  <section>
+    <h2>Problem 1: the roads</h2>
+    <p>The roads caused the most trouble. Vehicles jumped into the air at tunnel entrances. On bridges they sank into the surface. A road that looks smooth can still have a small step where two parts meet, and at high speed even a small step feels like a wall or a ramp.</p>
+    <p>The roads had to be fixed again and again. Sometimes a road looked right, but I only found the problem by driving over it. My lesson: do not trust how a road looks. Drive it.</p>
+  </section>
+
+  <section>
+    <h2>Problem 2: three regions in one browser game</h2>
+    <p>I wanted Kathmandu, Chitwan and Pokhara in one game, with highways between them. But a browser game has to download before you can play, and it also has to run on ordinary computers. The game now downloads about 11 MB before the menu appears. Fitting everything in while keeping it smooth was a balance the whole time.</p>
+  </section>
+
+  <section>
+    <h2>Problem 3: forgetting where the sounds came from</h2>
+    <p>This one surprised me, because it was not about code. When I wrote the credits, I had to go back and work out which music tracks I had used. The files in the game no longer had their names inside them. I had to compare them with my original downloads.</p>
+    <p>The Nepali computer voice was worse. I had not written down which voice I used, and different voices can have different licences. I decided to remake those clips with a voice whose source I could name.</p>
+    <p>If you are making a game, keep a simple list from the first day: file name, who made it, where you got it and its licence. It takes one minute. Finding out later takes much longer.</p>
+  </section>
+
+  <section>
+    <h2>What I would tell another beginner</h2>
+    <ul>
+      <li>Start with a place or subject you know well. You will notice mistakes that others miss.</li>
+      <li>An AI assistant can write code, but it cannot tell you whether the game feels right. You have to play it.</li>
+      <li>Describe problems exactly. "The bike jumps at the tunnel entrance" is much more useful than "the road is broken".</li>
+      <li>Keep your list of credits from the start.</li>
+    </ul>
+  </section>
+
+  <section id="more">
+    <h2>More</h2>
+    <ul>
+      <li><a href="../real-places-behind-battle-nepal/">The real places behind Battle Nepal</a></li>
+      <li><a href="../small-details-of-nepal/">The small details that make a game feel like Nepal</a></li>
+      <li><a href="../">All articles</a></li>
+      <li><a href="../../play/">Play Battle Nepal: Robo Attack</a></li>
+      <li><a href="../../missions/">Missions</a></li>
+      <li><a href="../../tips/">Tips</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap">
+  <ul class="foot-links">
+    <li><a href="../../../about/">About</a></li>
+    <li><a href="../../../contact/">Contact</a></li>
+    <li><a href="../../../privacy-policy/">Privacy Policy</a></li>
+    <li><a href="../../how-to-play/">How to play</a></li>
+    <li><a href="../../missions/">Missions</a></li>
+    <li><a href="../../tips/">Tips</a></li>
+    <li><a href="../../articles/">Articles</a></li>
+  </ul>
+  <p>Battle Nepal: Robo Attack, by Anjan Lamichhane.</p>
+</footer>
+
+</body>
+</html>
